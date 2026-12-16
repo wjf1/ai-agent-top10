@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:48:45.959Z",
+  "generatedAt": "2026-12-16T16:31:21.070Z",
   "latest": "2026-12-16",
   "dates": [
     "2026-12-16",
@@ -99,11 +99,11 @@
     {
       "date": "2026-12-16",
       "count": 10,
-      "totalGain": 50111,
+      "totalGain": 49345,
       "top": {
         "full_name": "stablyai/orca",
         "slug": "stablyai-orca",
-        "weeklyGain": 14891
+        "weeklyGain": 15060
       },
       "categories": [
         "framework",
@@ -118,8 +118,8 @@
         "nousresearch-hermes-agent",
         "affaan-m-ecc",
         "pbakaus-impeccable",
-        "blader-humanizer",
         "graphify-labs-graphify",
+        "blader-humanizer",
         "ebony-vinyl-dsh-our-free-model"
       ]
     },

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T01:41:09.255Z",
+  "generatedAt": "2026-12-16T16:25:20.888Z",
   "windowDays": 7,
   "poolSize": 43,
   "scoringVersion": "2.1.0",
@@ -26,18 +26,18 @@
         "ghostty",
         "grok-bot"
       ],
-      "stars": 186140,
-      "forks": 11979,
-      "openIssues": 13495,
+      "stars": 188249,
+      "forks": 12145,
+      "openIssues": 13900,
       "contributors": 469,
       "releases90d": 30,
       "prActivity": 200,
       "issueActivity": 200,
-      "weeklyGain": 14891,
-      "dailyGain": 2127.3,
+      "weeklyGain": 15060,
+      "dailyGain": 2151.4,
       "growthRate": 8,
-      "forksGain": 1126,
-      "forksGrowthRate": 9.4,
+      "forksGain": 1292,
+      "forksGrowthRate": 10.6,
       "gainSource": "snapshot",
       "gainExact": true,
       "gainUnreliable": false,
@@ -56,8 +56,8 @@
         "overall": 87
       },
       "why": {
-        "zh": "近 7 天新增 14,891 star（日均约 2,127，相对存量增速 8%），累计 186,140 star、11,979 fork。窗口内被 fork 1,126 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，469 位贡献者共同维护。",
-        "en": "Gained 14,891 stars over the last 7 days (~2,127/day, 8% of its base), now at 186,140 stars and 11,979 forks. 1,126 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 469 contributors."
+        "zh": "近 7 天新增 15,060 star（日均约 2,151，相对存量增速 8%），累计 188,249 star、12,145 fork。窗口内被 fork 1,292 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，469 位贡献者共同维护。",
+        "en": "Gained 15,060 stars over the last 7 days (~2,151/day, 8% of its base), now at 188,249 stars and 12,145 forks. 1,292 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 469 contributors."
       },
       "intro": {
         "zh": "Orca 是一款开源的 AI Agent 开发环境，让你用自己的 Claude Code、Codex 等代理，在本地或远程机器上处理开发任务。你可以从 Slack、Linear、GitHub 或手机发起工作，再回到 Orca 查看改动、审阅结果并继续跟进。",
@@ -87,8 +87,8 @@
       ],
       "cons": [
         {
-          "zh": "开放 issue 13,495 个，相对 star 规模偏高",
-          "en": "13,495 open issues — high relative to its star count"
+          "zh": "开放 issue 13,900 个，相对 star 规模偏高",
+          "en": "13,900 open issues — high relative to its star count"
         }
       ],
       "fitFor": [
@@ -131,18 +131,18 @@
         "claude-code",
         "ffmpeg"
       ],
-      "stars": 106815,
-      "forks": 10088,
-      "openIssues": 316,
+      "stars": 108134,
+      "forks": 10185,
+      "openIssues": 324,
       "contributors": 181,
       "releases90d": 30,
       "prActivity": 200,
       "issueActivity": 200,
-      "weeklyGain": 8545,
-      "dailyGain": 1220.7,
+      "weeklyGain": 8651,
+      "dailyGain": 1235.9,
       "growthRate": 8,
-      "forksGain": 738,
-      "forksGrowthRate": 7.3,
+      "forksGain": 835,
+      "forksGrowthRate": 8.2,
       "gainSource": "snapshot",
       "gainExact": true,
       "gainUnreliable": false,
@@ -161,8 +161,8 @@
         "overall": 84
       },
       "why": {
-        "zh": "近 7 天新增 8,545 star（日均约 1,221，相对存量增速 8%），累计 106,815 star、10,088 fork。窗口内被 fork 738 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，181 位贡献者共同维护。",
-        "en": "Gained 8,545 stars over the last 7 days (~1,221/day, 8% of its base), now at 106,815 stars and 10,088 forks. 738 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 181 contributors."
+        "zh": "近 7 天新增 8,651 star（日均约 1,236，相对存量增速 8%），累计 108,134 star、10,185 fork。窗口内被 fork 835 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，181 位贡献者共同维护。",
+        "en": "Gained 8,651 stars over the last 7 days (~1,236/day, 8% of its base), now at 108,134 stars and 10,185 forks. 835 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 181 contributors."
       },
       "intro": {
         "zh": "HyperFrames 是 HeyGen 推出的开源 AI 视频编辑器，可把 HTML、CSS、JavaScript 和媒体素材转成 MP4。你可以用自己的视频素材，也可以从描述开始创作；通过浏览器 Studio、桌面应用、命令行或 AI 编程助手来编辑，想改标题、剪辑节奏或字幕时，也能直接提出修改。",
@@ -231,18 +231,18 @@
         "developer-tools",
         "llm"
       ],
-      "stars": 213965,
-      "forks": 12699,
-      "openIssues": 390,
+      "stars": 214481,
+      "forks": 12742,
+      "openIssues": 403,
       "contributors": 143,
       "releases90d": 15,
       "prActivity": 141,
       "issueActivity": 200,
-      "weeklyGain": 6169,
-      "dailyGain": 881.3,
-      "growthRate": 2.9,
-      "forksGain": 659,
-      "forksGrowthRate": 5.2,
+      "weeklyGain": 5849,
+      "dailyGain": 835.6,
+      "growthRate": 2.7,
+      "forksGain": 702,
+      "forksGrowthRate": 5.5,
       "gainSource": "snapshot",
       "gainExact": true,
       "gainUnreliable": false,
@@ -251,18 +251,18 @@
       "rankChange": 0,
       "scores": {
         "heat": 95,
-        "community": 58,
+        "community": 57,
         "innovation": 68,
         "practical": 100,
         "ecosystem": 61,
-        "health": 78,
+        "health": 77,
         "forksGrowth": 86,
         "activity": 64,
         "overall": 77
       },
       "why": {
-        "zh": "近 7 天新增 6,169 star（日均约 881，相对存量增速 2.9%），累计 213,965 star、12,699 fork。窗口内被 fork 659 次，最近一次提交在 1 天前，近 30 天新建 PR 141 个、issue 200 个，143 位贡献者共同维护。",
-        "en": "Gained 6,169 stars over the last 7 days (~881/day, 2.9% of its base), now at 213,965 stars and 12,699 forks. 659 new forks in the window; last push 1 day(s) ago; 141 PRs and 200 issues opened in the last 30 days; 143 contributors."
+        "zh": "近 7 天新增 5,849 star（日均约 836，相对存量增速 2.7%），累计 214,481 star、12,742 fork。窗口内被 fork 702 次，最近一次提交在 2 天前，近 30 天新建 PR 141 个、issue 200 个，143 位贡献者共同维护。",
+        "en": "Gained 5,849 stars over the last 7 days (~836/day, 2.7% of its base), now at 214,481 stars and 12,742 forks. 702 new forks in the window; last push 2 day(s) ago; 141 PRs and 200 issues opened in the last 30 days; 143 contributors."
       },
       "intro": {
         "zh": "Ponytail 是一组面向 AI 编程代理的技能，鼓励代理先看项目已有的组件和做法，只写任务真正需要的代码。它也提供代码审查、全仓库审计和任务转 PR 流程，适合希望代码更精简、同时不漏掉测试与安全检查的开发者。",
@@ -331,18 +331,18 @@
         "codex",
         "coding-agents"
       ],
-      "stars": 110982,
-      "forks": 7617,
-      "openIssues": 375,
+      "stars": 111350,
+      "forks": 7648,
+      "openIssues": 384,
       "contributors": 105,
       "releases90d": 13,
       "prActivity": 200,
       "issueActivity": 200,
-      "weeklyGain": 4191,
-      "dailyGain": 598.7,
-      "growthRate": 3.8,
-      "forksGain": 224,
-      "forksGrowthRate": 2.9,
+      "weeklyGain": 3989,
+      "dailyGain": 569.9,
+      "growthRate": 3.6,
+      "forksGain": 255,
+      "forksGrowthRate": 3.3,
       "gainSource": "snapshot",
       "gainExact": true,
       "gainUnreliable": false,
@@ -356,13 +356,13 @@
         "practical": 100,
         "ecosystem": 36,
         "health": 78,
-        "forksGrowth": 67,
+        "forksGrowth": 68,
         "activity": 100,
         "overall": 76
       },
       "why": {
-        "zh": "近 7 天新增 4,191 star（日均约 599，相对存量增速 3.8%），累计 110,982 star、7,617 fork。窗口内被 fork 224 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，105 位贡献者共同维护。",
-        "en": "Gained 4,191 stars over the last 7 days (~599/day, 3.8% of its base), now at 110,982 stars and 7,617 forks. 224 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 105 contributors."
+        "zh": "近 7 天新增 3,989 star（日均约 570，相对存量增速 3.6%），累计 111,350 star、7,648 fork。窗口内被 fork 255 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，105 位贡献者共同维护。",
+        "en": "Gained 3,989 stars over the last 7 days (~570/day, 3.6% of its base), now at 111,350 stars and 7,648 forks. 255 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 105 contributors."
       },
       "intro": {
         "zh": "Archify 是一款给 Claude Code、Codex、Cursor 等 AI 编程助手使用的 Agent Skill，能把想法、计划或代码库变成可交互的 HTML 图解或单页解答。你可以直接描述要理解的内容，也可以让 Agent 阅读仓库，生成有代码依据的架构图，再继续修改、探索和分享。",
@@ -431,18 +431,18 @@
         "claude-code",
         "codex"
       ],
-      "stars": 273047,
-      "forks": 62568,
-      "openIssues": 56486,
+      "stars": 273448,
+      "forks": 62672,
+      "openIssues": 56626,
       "contributors": 405,
       "releases90d": 30,
       "prActivity": 200,
       "issueActivity": 200,
-      "weeklyGain": 3427,
-      "dailyGain": 489.6,
-      "growthRate": 1.3,
-      "forksGain": 1017,
-      "forksGrowthRate": 1.6,
+      "weeklyGain": 3350,
+      "dailyGain": 478.6,
+      "growthRate": 1.2,
+      "forksGain": 1121,
+      "forksGrowthRate": 1.8,
       "gainSource": "snapshot",
       "gainExact": true,
       "gainUnreliable": false,
@@ -461,8 +461,8 @@
         "overall": 81
       },
       "why": {
-        "zh": "近 7 天新增 3,427 star（日均约 490，相对存量增速 1.3%），累计 273,047 star、62,568 fork。窗口内被 fork 1,017 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，405 位贡献者共同维护。",
-        "en": "Gained 3,427 stars over the last 7 days (~490/day, 1.3% of its base), now at 273,047 stars and 62,568 forks. 1,017 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 405 contributors."
+        "zh": "近 7 天新增 3,350 star（日均约 479，相对存量增速 1.2%），累计 273,448 star、62,672 fork。窗口内被 fork 1,121 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，405 位贡献者共同维护。",
+        "en": "Gained 3,350 stars over the last 7 days (~479/day, 1.2% of its base), now at 273,448 stars and 62,672 forks. 1,121 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 405 contributors."
       },
       "intro": {
         "zh": "Hermes Agent 是 Nous Research 推出的可持续学习型 AI 助手，会从任务中创建和改进技能，并在不同会话间保存、检索信息。它能运行在本机、服务器或云端环境，也可通过 Telegram、Discord、Slack 等渠道交流，适合需要长期运行和持续积累上下文的工作。",
@@ -496,8 +496,8 @@
           "en": "No open-source license declared — legal uncertainty for commercial use"
         },
         {
-          "zh": "开放 issue 56,486 个，相对 star 规模偏高",
-          "en": "56,486 open issues — high relative to its star count"
+          "zh": "开放 issue 56,626 个，相对 star 规模偏高",
+          "en": "56,626 open issues — high relative to its star count"
         }
       ],
       "fitFor": [
@@ -532,18 +532,18 @@
         "mcp",
         "productivity"
       ],
-      "stars": 323514,
-      "forks": 47319,
-      "openIssues": 283,
+      "stars": 323819,
+      "forks": 47366,
+      "openIssues": 284,
       "contributors": 402,
       "releases90d": 2,
       "prActivity": 200,
       "issueActivity": 200,
-      "weeklyGain": 3392,
-      "dailyGain": 484.6,
+      "weeklyGain": 3235,
+      "dailyGain": 462.1,
       "growthRate": 1,
-      "forksGain": 437,
-      "forksGrowthRate": 0.9,
+      "forksGain": 484,
+      "forksGrowthRate": 1,
       "gainSource": "snapshot",
       "gainExact": true,
       "gainUnreliable": false,
@@ -552,18 +552,18 @@
       "rankChange": -1,
       "scores": {
         "heat": 88,
-        "community": 71,
+        "community": 70,
         "innovation": 78,
         "practical": 100,
         "ecosystem": 75,
         "health": 88,
-        "forksGrowth": 92,
+        "forksGrowth": 94,
         "activity": 100,
         "overall": 87
       },
       "why": {
-        "zh": "近 7 天新增 3,392 star（日均约 485，相对存量增速 1%），累计 323,514 star、47,319 fork。窗口内被 fork 437 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，402 位贡献者共同维护。",
-        "en": "Gained 3,392 stars over the last 7 days (~485/day, 1% of its base), now at 323,514 stars and 47,319 forks. 437 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 402 contributors."
+        "zh": "近 7 天新增 3,235 star（日均约 462，相对存量增速 1%），累计 323,819 star、47,366 fork。窗口内被 fork 484 次，最近一次提交在 1 天前，近 30 天新建 PR 200 个、issue 200 个，402 位贡献者共同维护。",
+        "en": "Gained 3,235 stars over the last 7 days (~462/day, 1% of its base), now at 323,819 stars and 47,366 forks. 484 new forks in the window; last push 1 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 402 contributors."
       },
       "intro": {
         "zh": "ECC 是一套让 AI 代理更高效的系统，帮助它们在写代码时先规划、再构建、再验证，像人类工程师一样工作。只需一次安装，所有代理都能使用统一的工作流程，支持 Claude Code、Codex、Cursor 等主流工具。",
@@ -629,18 +629,18 @@
         "design",
         "slop"
       ],
-      "stars": 126967,
-      "forks": 7750,
-      "openIssues": 70,
+      "stars": 127214,
+      "forks": 7766,
+      "openIssues": 71,
       "contributors": 70,
       "releases90d": 30,
       "prActivity": 200,
       "issueActivity": 200,
-      "weeklyGain": 2459,
-      "dailyGain": 351.3,
+      "weeklyGain": 2368,
+      "dailyGain": 338.3,
       "growthRate": 1.9,
-      "forksGain": 177,
-      "forksGrowthRate": 2.3,
+      "forksGain": 193,
+      "forksGrowthRate": 2.5,
       "gainSource": "snapshot",
       "gainExact": true,
       "gainUnreliable": false,
@@ -650,17 +650,17 @@
       "scores": {
         "heat": 86,
         "community": 66,
-        "innovation": 57,
+        "innovation": 56,
         "practical": 100,
         "ecosystem": 43,
         "health": 91,
-        "forksGrowth": 62,
+        "forksGrowth": 59,
         "activity": 100,
-        "overall": 76
+        "overall": 75
       },
       "why": {
-        "zh": "近 7 天新增 2,459 star（日均约 351，相对存量增速 1.9%），累计 126,967 star、7,750 fork。窗口内被 fork 177 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，70 位贡献者共同维护。",
-        "en": "Gained 2,459 stars over the last 7 days (~351/day, 1.9% of its base), now at 126,967 stars and 7,750 forks. 177 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 70 contributors."
+        "zh": "近 7 天新增 2,368 star（日均约 338，相对存量增速 1.9%），累计 127,214 star、7,766 fork。窗口内被 fork 193 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，70 位贡献者共同维护。",
+        "en": "Gained 2,368 stars over the last 7 days (~338/day, 1.9% of its base), now at 127,214 stars and 7,766 forks. 193 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 70 contributors."
       },
       "intro": {
         "zh": "Impeccable 为 AI 编程助手提供一套设计表达词汇和操作技能，帮助你改进现有界面、创建新页面，并检查交付质量。安装后在项目中初始化，Agent 会读取代码并整理项目背景；之后你可以指定某个组件做视觉调整，或用 critique 和 audit 找出优先要修的问题。",
@@ -697,102 +697,6 @@
     },
     {
       "rank": 8,
-      "slug": "blader-humanizer",
-      "full_name": "blader/humanizer",
-      "name": "humanizer",
-      "owner": "blader",
-      "url": "https://github.com/blader/humanizer",
-      "homepage": "https://skills.sh/blader/humanizer",
-      "language": "Python",
-      "category": "framework",
-      "description": "Agent skill that removes signs of AI-generated writing from text",
-      "topics": [
-        "agent-skills",
-        "ai-humanizer",
-        "ai-writing",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "cursor"
-      ],
-      "stars": 81143,
-      "forks": 6451,
-      "openIssues": 5,
-      "contributors": 31,
-      "releases90d": 4,
-      "prActivity": 30,
-      "issueActivity": 41,
-      "weeklyGain": 2379,
-      "dailyGain": 339.9,
-      "growthRate": 2.9,
-      "forksGain": 226,
-      "forksGrowthRate": 3.5,
-      "gainSource": "snapshot",
-      "gainExact": true,
-      "gainUnreliable": false,
-      "gainLowerBound": false,
-      "gainCapped": false,
-      "rankChange": 0,
-      "scores": {
-        "heat": 84,
-        "community": 53,
-        "innovation": 56,
-        "practical": 100,
-        "ecosystem": 20,
-        "health": 87,
-        "forksGrowth": 67,
-        "activity": 11,
-        "overall": 61
-      },
-      "why": {
-        "zh": "近 7 天新增 2,379 star（日均约 340，相对存量增速 2.9%），累计 81,143 star、6,451 fork。窗口内被 fork 226 次，最近一次提交在 3 天前，近 30 天新建 PR 30 个、issue 41 个，31 位贡献者共同维护。",
-        "en": "Gained 2,379 stars over the last 7 days (~340/day, 2.9% of its base), now at 81,143 stars and 6,451 forks. 226 new forks in the window; last push 3 day(s) ago; 30 PRs and 41 issues opened in the last 30 days; 31 contributors."
-      },
-      "intro": {
-        "zh": "Humanizer 是一个面向英文文本的编辑技能，帮助 AI 助手把草稿改得更自然，也更贴近写作者自己的语气。给它一段草稿和一些写作样本或背景，就能用于修改邮件、通知等内容；也可以直接复制提示词到聊天工具里使用。",
-        "en": "Humanizer is an editing skill for English prose that helps AI assistants make drafts sound more natural and more like the person who wrote them. Give it a draft and some context or writing samples to help revise emails, announcements, and other text, or copy its prompt directly into a chat."
-      },
-      "cardLine": {
-        "zh": "一款英文写作编辑技能，让 AI 草稿更自然、更像你的语气。",
-        "en": "An English editing skill that makes AI drafts sound natural and more like you."
-      },
-      "highlights": [
-        {
-          "zh": "把生硬或冗长的句子改得更直接，适合润色邮件、通知和日常消息。",
-          "en": "Make stiff or wordy sentences more direct when polishing emails, notices, and everyday messages."
-        },
-        {
-          "zh": "提供写作样本后，可让改写贴近你的表达方式，而不是套用通用口吻。",
-          "en": "Provide writing samples so revisions better match your voice instead of using a generic tone."
-        },
-        {
-          "zh": "检查 26 种 AI 写作常见模式，帮助找出读起来不自然的表达。",
-          "en": "Check for 26 common patterns in AI writing to spot wording that sounds unnatural."
-        },
-        {
-          "zh": "可配合 Claude Code、Codex、Cursor 等工具使用，也能复制提示词到聊天中。",
-          "en": "Use it with tools such as Claude Code, Codex, and Cursor, or copy the prompt into a chat."
-        }
-      ],
-      "cons": [],
-      "fitFor": [
-        {
-          "zh": "要把 Agent 能力嵌进自己产品的开发者",
-          "en": "Developers embedding agent capabilities into their own product"
-        },
-        {
-          "zh": "需要可扩展抽象层而非端到端方案的团队",
-          "en": "Teams wanting an extensible abstraction layer rather than a turnkey app"
-        }
-      ],
-      "quickstart": "# 摘自 blader/humanizer 的 README\nnpx skills add blader/humanizer",
-      "interpretationSource": "llm",
-      "firstSeen": "2026-12-16",
-      "scoringVersion": "2.1.0"
-    },
-    {
-      "rank": 9,
       "slug": "graphify-labs-graphify",
       "full_name": "Graphify-Labs/graphify",
       "name": "graphify",
@@ -812,38 +716,38 @@
         "codex",
         "cursor"
       ],
-      "stars": 161400,
-      "forks": 15579,
-      "openIssues": 2017,
+      "stars": 161664,
+      "forks": 15610,
+      "openIssues": 2024,
       "contributors": 415,
       "releases90d": 30,
       "prActivity": 200,
       "issueActivity": 200,
-      "weeklyGain": 2369,
-      "dailyGain": 338.4,
-      "growthRate": 1.5,
-      "forksGain": 258,
-      "forksGrowthRate": 1.7,
+      "weeklyGain": 2304,
+      "dailyGain": 329.1,
+      "growthRate": 1.4,
+      "forksGain": 289,
+      "forksGrowthRate": 1.9,
       "gainSource": "snapshot",
       "gainExact": true,
       "gainUnreliable": false,
       "gainLowerBound": false,
       "gainCapped": false,
-      "rankChange": -2,
+      "rankChange": -1,
       "scores": {
-        "heat": 81,
-        "community": 64,
+        "heat": 84,
+        "community": 63,
         "innovation": 79,
         "practical": 100,
         "ecosystem": 74,
-        "health": 69,
-        "forksGrowth": 83,
+        "health": 68,
+        "forksGrowth": 85,
         "activity": 100,
-        "overall": 82
+        "overall": 83
       },
       "why": {
-        "zh": "近 7 天新增 2,369 star（日均约 338，相对存量增速 1.5%），累计 161,400 star、15,579 fork。窗口内被 fork 258 次，最近一次提交在 2 天前，近 30 天新建 PR 200 个、issue 200 个，415 位贡献者共同维护。",
-        "en": "Gained 2,369 stars over the last 7 days (~338/day, 1.5% of its base), now at 161,400 stars and 15,579 forks. 258 new forks in the window; last push 2 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 415 contributors."
+        "zh": "近 7 天新增 2,304 star（日均约 329，相对存量增速 1.4%），累计 161,664 star、15,610 fork。窗口内被 fork 289 次，最近一次提交在 3 天前，近 30 天新建 PR 200 个、issue 200 个，415 位贡献者共同维护。",
+        "en": "Gained 2,304 stars over the last 7 days (~329/day, 1.4% of its base), now at 161,664 stars and 15,610 forks. 289 new forks in the window; last push 3 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 415 contributors."
       },
       "intro": {
         "zh": "把整个代码库连同文档、SQL schema、配置甚至 PDF 一起，变成一张可以查询的知识图谱。在 Claude Code、Cursor 等 AI 助手里输入 /graphify，它就用 tree-sitter 本地解析代码建图，之后你可以直接提问、追踪依赖，而不是在文件里 grep。",
@@ -892,6 +796,102 @@
       "scoringVersion": "2.1.0"
     },
     {
+      "rank": 9,
+      "slug": "blader-humanizer",
+      "full_name": "blader/humanizer",
+      "name": "humanizer",
+      "owner": "blader",
+      "url": "https://github.com/blader/humanizer",
+      "homepage": "https://skills.sh/blader/humanizer",
+      "language": "Python",
+      "category": "framework",
+      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "topics": [
+        "agent-skills",
+        "ai-humanizer",
+        "ai-writing",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "stars": 81388,
+      "forks": 6471,
+      "openIssues": 5,
+      "contributors": 31,
+      "releases90d": 4,
+      "prActivity": 30,
+      "issueActivity": 41,
+      "weeklyGain": 2296,
+      "dailyGain": 328,
+      "growthRate": 2.8,
+      "forksGain": 246,
+      "forksGrowthRate": 3.8,
+      "gainSource": "snapshot",
+      "gainExact": true,
+      "gainUnreliable": false,
+      "gainLowerBound": false,
+      "gainCapped": false,
+      "rankChange": -1,
+      "scores": {
+        "heat": 81,
+        "community": 53,
+        "innovation": 56,
+        "practical": 100,
+        "ecosystem": 20,
+        "health": 86,
+        "forksGrowth": 66,
+        "activity": 11,
+        "overall": 60
+      },
+      "why": {
+        "zh": "近 7 天新增 2,296 star（日均约 328，相对存量增速 2.8%），累计 81,388 star、6,471 fork。窗口内被 fork 246 次，最近一次提交在 3 天前，近 30 天新建 PR 30 个、issue 41 个，31 位贡献者共同维护。",
+        "en": "Gained 2,296 stars over the last 7 days (~328/day, 2.8% of its base), now at 81,388 stars and 6,471 forks. 246 new forks in the window; last push 3 day(s) ago; 30 PRs and 41 issues opened in the last 30 days; 31 contributors."
+      },
+      "intro": {
+        "zh": "Humanizer 是一个面向英文文本的编辑技能，帮助 AI 助手把草稿改得更自然，也更贴近写作者自己的语气。给它一段草稿和一些写作样本或背景，就能用于修改邮件、通知等内容；也可以直接复制提示词到聊天工具里使用。",
+        "en": "Humanizer is an editing skill for English prose that helps AI assistants make drafts sound more natural and more like the person who wrote them. Give it a draft and some context or writing samples to help revise emails, announcements, and other text, or copy its prompt directly into a chat."
+      },
+      "cardLine": {
+        "zh": "一款英文写作编辑技能，让 AI 草稿更自然、更像你的语气。",
+        "en": "An English editing skill that makes AI drafts sound natural and more like you."
+      },
+      "highlights": [
+        {
+          "zh": "把生硬或冗长的句子改得更直接，适合润色邮件、通知和日常消息。",
+          "en": "Make stiff or wordy sentences more direct when polishing emails, notices, and everyday messages."
+        },
+        {
+          "zh": "提供写作样本后，可让改写贴近你的表达方式，而不是套用通用口吻。",
+          "en": "Provide writing samples so revisions better match your voice instead of using a generic tone."
+        },
+        {
+          "zh": "检查 26 种 AI 写作常见模式，帮助找出读起来不自然的表达。",
+          "en": "Check for 26 common patterns in AI writing to spot wording that sounds unnatural."
+        },
+        {
+          "zh": "可配合 Claude Code、Codex、Cursor 等工具使用，也能复制提示词到聊天中。",
+          "en": "Use it with tools such as Claude Code, Codex, and Cursor, or copy the prompt into a chat."
+        }
+      ],
+      "cons": [],
+      "fitFor": [
+        {
+          "zh": "要把 Agent 能力嵌进自己产品的开发者",
+          "en": "Developers embedding agent capabilities into their own product"
+        },
+        {
+          "zh": "需要可扩展抽象层而非端到端方案的团队",
+          "en": "Teams wanting an extensible abstraction layer rather than a turnkey app"
+        }
+      ],
+      "quickstart": "# 摘自 blader/humanizer 的 README\nnpx skills add blader/humanizer",
+      "interpretationSource": "llm",
+      "firstSeen": "2026-12-16",
+      "scoringVersion": "2.1.0"
+    },
+    {
       "rank": 10,
       "slug": "ebony-vinyl-dsh-our-free-model",
       "full_name": "Ebony-Vinyl/dsh-our-free-model",
@@ -912,18 +912,18 @@
         "free-model",
         "llm"
       ],
-      "stars": 98719,
-      "forks": 2857,
-      "openIssues": 152,
+      "stars": 98993,
+      "forks": 2866,
+      "openIssues": 150,
       "contributors": 53,
       "releases90d": 30,
       "prActivity": 200,
       "issueActivity": 200,
-      "weeklyGain": 2289,
-      "dailyGain": 327,
+      "weeklyGain": 2243,
+      "dailyGain": 320.4,
       "growthRate": 2.3,
-      "forksGain": 91,
-      "forksGrowthRate": 3.2,
+      "forksGain": 100,
+      "forksGrowthRate": 3.5,
       "gainSource": "snapshot",
       "gainExact": true,
       "gainUnreliable": false,
@@ -933,17 +933,17 @@
       "scores": {
         "heat": 79,
         "community": 55,
-        "innovation": 65,
+        "innovation": 64,
         "practical": 62,
         "ecosystem": 31,
         "health": 51,
         "forksGrowth": 45,
         "activity": 100,
-        "overall": 63
+        "overall": 62
       },
       "why": {
-        "zh": "近 7 天新增 2,289 star（日均约 327，相对存量增速 2.3%），累计 98,719 star、2,857 fork。窗口内被 fork 91 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，53 位贡献者共同维护。",
-        "en": "Gained 2,289 stars over the last 7 days (~327/day, 2.3% of its base), now at 98,719 stars and 2,857 forks. 91 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 53 contributors."
+        "zh": "近 7 天新增 2,243 star（日均约 320，相对存量增速 2.3%），累计 98,993 star、2,866 fork。窗口内被 fork 100 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，53 位贡献者共同维护。",
+        "en": "Gained 2,243 stars over the last 7 days (~320/day, 2.3% of its base), now at 98,993 stars and 2,866 forks. 100 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 53 contributors."
       },
       "intro": {
         "zh": "「Ebony-Vinyl/dsh-our-free-model」的仓库自述是 “在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.”；它属于框架 / SDK，可把 Agent 能力集成进自研产品或工作流；聚焦 AI Agent、DeepSeek、开发者工具、大语言模型 等方向；主要使用 JavaScript。",
@@ -963,12 +963,12 @@
           "en": "30 release(s) in the last 90 days"
         },
         {
-          "zh": "7 天内新增 91 次 fork",
-          "en": "91 new forks in the window"
+          "zh": "7 天内新增 100 次 fork",
+          "en": "100 new forks in the window"
         },
         {
-          "zh": "新仓库，创建至今仅 82 天",
-          "en": "Young project — only 82 days old"
+          "zh": "新仓库，创建至今仅 83 天",
+          "en": "Young project — only 83 days old"
         }
       ],
       "cons": [
@@ -995,7 +995,7 @@
           "en": "Teams wanting an extensible abstraction layer rather than a turnkey app"
         }
       ],
-      "quickstart": "# 摘自 Ebony-Vinyl/dsh-our-free-model 的 README\ndsh plugin add @ebony-vinyl/dsh-our-free-model@3.1.1",
+      "quickstart": "# 摘自 Ebony-Vinyl/dsh-our-free-model 的 README\ndsh plugin add @ebony-vinyl/dsh-our-free-model@3.1.2",
       "interpretationSource": "rules",
       "firstSeen": "2026-12-16",
       "scoringVersion": "2.1.0"
