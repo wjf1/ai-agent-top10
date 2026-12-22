@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-21T14:05:27.153Z",
-  "latest": "2026-12-21",
+  "generatedAt": "2026-12-22T13:23:26.993Z",
+  "latest": "2026-12-22",
   "dates": [
+    "2026-12-22",
     "2026-12-21",
     "2026-12-20",
     "2026-12-19",
@@ -101,6 +102,34 @@
     "2026-09-13"
   ],
   "days": [
+    {
+      "date": "2026-12-22",
+      "count": 10,
+      "totalGain": 38587,
+      "top": {
+        "full_name": "stablyai/orca",
+        "slug": "stablyai-orca",
+        "weeklyGain": 15740
+      },
+      "categories": [
+        "framework",
+        "app",
+        "tool",
+        "other"
+      ],
+      "slugs": [
+        "stablyai-orca",
+        "heygen-com-hyperframes",
+        "dietrichgebert-ponytail",
+        "affaan-m-ecc",
+        "leonxlnx-taste-skill",
+        "pbakaus-impeccable",
+        "graphify-labs-graphify",
+        "blader-humanizer",
+        "nousresearch-hermes-agent",
+        "firecrawl-firecrawl"
+      ]
+    },
     {
       "date": "2026-12-21",
       "count": 10,
