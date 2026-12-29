@@ -1,0 +1,992 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T14:07:16.396Z",
+  "windowDays": 7,
+  "poolSize": 43,
+  "scoringVersion": "2.1.0",
+  "entries": [
+    {
+      "rank": 1,
+      "slug": "stablyai-orca",
+      "full_name": "stablyai/orca",
+      "name": "orca",
+      "owner": "stablyai",
+      "url": "https://github.com/stablyai/orca",
+      "homepage": "https://orca.dev/",
+      "language": "TypeScript",
+      "category": "framework",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "topics": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty"
+      ],
+      "stars": 222190,
+      "forks": 14502,
+      "openIssues": 15464,
+      "contributors": 470,
+      "releases90d": 30,
+      "prActivity": 200,
+      "issueActivity": 200,
+      "weeklyGain": 15926,
+      "dailyGain": 2275.1,
+      "growthRate": 7.2,
+      "forksGain": 1260,
+      "forksGrowthRate": 8.7,
+      "gainSource": "snapshot",
+      "gainExact": true,
+      "gainUnreliable": false,
+      "gainLowerBound": false,
+      "gainCapped": false,
+      "rankChange": 0,
+      "scores": {
+        "heat": 100,
+        "community": 72,
+        "innovation": 84,
+        "practical": 100,
+        "ecosystem": 75,
+        "health": 65,
+        "forksGrowth": 92,
+        "activity": 100,
+        "overall": 88
+      },
+      "why": {
+        "zh": "近 7 天新增 15,926 star（日均约 2,275，相对存量增速 7.2%），累计 222,190 star、14,502 fork。窗口内被 fork 1,260 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，470 位贡献者共同维护。",
+        "en": "Gained 15,926 stars over the last 7 days (~2,275/day, 7.2% of its base), now at 222,190 stars and 14,502 forks. 1,260 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 470 contributors."
+      },
+      "intro": {
+        "zh": "Orca 是一个让你能够运行一支机器人大队的平台，支持使用自己的 Claude Code、Grok 或 Codex 等订阅。它提供跨桌面、移动端和远程运行时的体验，你可以通过 Slack 或手机与机器人对话，即使在笔记本睡眠时任务也能继续。",
+        "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. You can chat with bots via Slack or phone, and tasks keep running even when your laptop sleeps."
+      },
+      "cardLine": {
+        "zh": "一站式 AI 机器人大队管理平台",
+        "en": "Run a fleet of bots with your own subscriptions across desktop, mobile, and remote runtimes."
+      },
+      "highlights": [
+        {
+          "zh": "支持通过 Slack、Linear、GitHub 等多渠道与机器人对话，任务完成后可自动生成 Pull Request。",
+          "en": "Chat with bots via Slack, Linear, or GitHub; tasks auto-generate pull requests upon completion."
+        },
+        {
+          "zh": "任务即使在本地设备睡眠时，通过远程运行时或云 VM 也能继续执行。",
+          "en": "Tasks continue running on remote servers or cloud VMs even when your local laptop sleeps."
+        },
+        {
+          "zh": "提供「平行工作树」功能，让多个机器人在隔离环境中同时工作而不互相干扰。",
+          "en": "Parallel worktrees allow multiple agents to work in isolated environments side-by-side without interference."
+        },
+        {
+          "zh": "内置审查与反馈机制，你可以查看 diff、在 exact 行留下注释，并将反馈发回给机器人进行修复。",
+          "en": "Built-in review workflow: view diffs, leave line-specific notes, and send feedback back to agents to fix issues."
+        }
+      ],
+      "cons": [
+        {
+          "zh": "开放 issue 15,464 个，相对 star 规模偏高",
+          "en": "15,464 open issues — high relative to its star count"
+        }
+      ],
+      "fitFor": [
+        {
+          "zh": "探索多智能体协作、角色分工与复杂流水线编排的架构师",
+          "en": "Architects exploring multi-agent collaboration, role assignments, and pipeline orchestration"
+        },
+        {
+          "zh": "希望借助 AI 辅助编程、自动化代码审查或工程提效的开发团队",
+          "en": "Development teams implementing AI coding assistants, automated code review, or dev productivity"
+        },
+        {
+          "zh": "要把 Agent 能力嵌进自己产品的开发者",
+          "en": "Developers embedding agent capabilities into their own product"
+        }
+      ],
+      "quickstart": "# 摘自 stablyai/orca 的 README\n# macOS (Homebrew)\n# Always use the full name; bare `orca` is an unrelated Plotly cask.\nbrew install --cask stablyai/orca/orca\n# Upgrade an existing install\nbrew upgrade --cask stablyai/orca/orca\n# Release candidates (conflicts with the stable cask; uninstall it first)\nbrew install --cask stablyai/orca/orca@rc\n\n# Arch Linux (AUR) — or stably-orca-git to build from source\nyay -S stably-orca-bin",
+      "interpretationSource": "llm",
+      "firstSeen": "2026-12-29",
+      "scoringVersion": "2.1.0"
+    },
+    {
+      "rank": 2,
+      "slug": "panniantong-agent-reach",
+      "full_name": "Panniantong/Agent-Reach",
+      "name": "Agent-Reach",
+      "owner": "Panniantong",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "homepage": "https://agent-reach.ai/",
+      "language": "Python",
+      "category": "tool",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili",
+        "claude-code",
+        "cli",
+        "cursor"
+      ],
+      "stars": 129705,
+      "forks": 11656,
+      "openIssues": 308,
+      "contributors": 62,
+      "releases90d": 4,
+      "prActivity": 131,
+      "issueActivity": 188,
+      "weeklyGain": 5976,
+      "dailyGain": 853.7,
+      "growthRate": 4.6,
+      "forksGain": 488,
+      "forksGrowthRate": 4.2,
+      "gainSource": "snapshot",
+      "gainExact": true,
+      "gainUnreliable": false,
+      "gainLowerBound": false,
+      "gainCapped": false,
+      "rankChange": 0,
+      "scores": {
+        "heat": 98,
+        "community": 61,
+        "innovation": 78,
+        "practical": 100,
+        "ecosystem": 47,
+        "health": 83,
+        "forksGrowth": 82,
+        "activity": 27,
+        "overall": 73
+      },
+      "why": {
+        "zh": "近 7 天新增 5,976 star（日均约 854，相对存量增速 4.6%），累计 129,705 star、11,656 fork。窗口内被 fork 488 次，最近一次提交在 1 天前，近 30 天新建 PR 131 个、issue 188 个，62 位贡献者共同维护。",
+        "en": "Gained 5,976 stars over the last 7 days (~854/day, 4.6% of its base), now at 129,705 stars and 11,656 forks. 488 new forks in the window; last push 1 day(s) ago; 131 PRs and 188 issues opened in the last 30 days; 62 contributors."
+      },
+      "intro": {
+        "zh": "给 AI Agent 加上‘眼睛’，让它能浏览 Twitter、Reddit、YouTube、Bilibili、小红书等 14 大主流平台，直接读取帖子、评论和视频字幕。无需编写爬虫代码，一条指令即可获取结构化信息，帮助 Agent 真正‘看懂’互联网内容。",
+        "en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. It lets agents access posts, comments, and video transcripts from 14 major platforms without writing crawler code, enabling them to truly 'read' internet content with a single command."
+      },
+      "cardLine": {
+        "zh": "AI Agent 的互联网阅读与搜索工具箱",
+        "en": "AI Agent internet reading and search toolkit"
+      },
+      "highlights": [
+        {
+          "zh": "一键读取小红书、B站、YouTube 等平台的帖子、评论与视频字幕，无需手动爬取",
+          "en": "One-click reading of posts, comments, and video subtitles from platforms like XiaoHongShu, Bilibili, and YouTube without manual crawling"
+        },
+        {
+          "zh": "支持中文社区（小红书、B站、V2EX、雪球）的结构化信息提取，比通用搜索结果更完整",
+          "en": "Supports structured information extraction from Chinese communities (XiaoHongShu, Bilibili, V2EX, etc.), providing more complete results than general search"
+        },
+        {
+          "zh": "免费开源，本地部署后零 API 费用，仅在调用成功时扣费，空结果和 24 小时缓存复用免费",
+          "en": "Free and open source, zero API fees after local deployment, only charged on successful calls; empty results and 24-hour cache reuse are free"
+        },
+        {
+          "zh": "可直接嵌入 Claude Code、Codex、Cursor 等常用 Agent，或使用官方云端版无需安装",
+          "en": "Can be embedded directly into common Agents like Claude Code, Codex, Cursor, or used via the official cloud version without installation"
+        }
+      ],
+      "cons": [],
+      "fitFor": [
+        {
+          "zh": "需要搭建知识库、文档问答或 RAG 检索链路的团队",
+          "en": "Teams building knowledge bases, doc Q&A, or RAG retrieval pipelines"
+        },
+        {
+          "zh": "需要网页自动化操作、跨系统流程 RPA 或数据采集的工程师",
+          "en": "Engineers requiring web browser automation, cross-system RPA, or web data extraction"
+        },
+        {
+          "zh": "想给现有工作流加一层 Agent 自动化的团队",
+          "en": "Teams adding an agent-automation layer to an existing workflow"
+        }
+      ],
+      "quickstart": "# 摘自 Panniantong/Agent-Reach 的 README\n帮我接入 Agent Reach Cloud，按照 https://agent-reach.ai/llms.txt?utm_source=github 完成配置，打开授权页面由我确认授权，然后只做一次免费的账户连接检查。",
+      "interpretationSource": "llm",
+      "firstSeen": "2026-12-29",
+      "scoringVersion": "2.1.0"
+    },
+    {
+      "rank": 3,
+      "slug": "affaan-m-ecc",
+      "full_name": "affaan-m/ECC",
+      "name": "ECC",
+      "owner": "affaan-m",
+      "url": "https://github.com/affaan-m/ECC",
+      "homepage": "https://ecc.tools/",
+      "language": "JavaScript",
+      "category": "framework",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "stars": 331461,
+      "forks": 48235,
+      "openIssues": 314,
+      "contributors": 411,
+      "releases90d": 2,
+      "prActivity": 200,
+      "issueActivity": 200,
+      "weeklyGain": 4250,
+      "dailyGain": 607.1,
+      "growthRate": 1.3,
+      "forksGain": 556,
+      "forksGrowthRate": 1.2,
+      "gainSource": "snapshot",
+      "gainExact": true,
+      "gainUnreliable": false,
+      "gainLowerBound": false,
+      "gainCapped": false,
+      "rankChange": 0,
+      "scores": {
+        "heat": 95,
+        "community": 70,
+        "innovation": 80,
+        "practical": 100,
+        "ecosystem": 75,
+        "health": 88,
+        "forksGrowth": 95,
+        "activity": 100,
+        "overall": 88
+      },
+      "why": {
+        "zh": "近 7 天新增 4,250 star（日均约 607，相对存量增速 1.3%），累计 331,461 star、48,235 fork。窗口内被 fork 556 次，最近一次提交在 1 天前，近 30 天新建 PR 200 个、issue 200 个，411 位贡献者共同维护。",
+        "en": "Gained 4,250 stars over the last 7 days (~607/day, 1.3% of its base), now at 331,461 stars and 48,235 forks. 556 new forks in the window; last push 1 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 411 contributors."
+      },
+      "intro": {
+        "zh": "ECC 是一个为 AI Agent 打造的「工程系统」，它在 Claude Code、Codex 等平台上提供计划、测试、自查、记忆和技能库等功能，让 Agent 能像工程师一样协作而非单纯生成代码。",
+        "en": "ECC is an 'engineering system' for AI Agents, providing planning, testing, self-review, memory, and a skill library so agents can collaborate like engineers rather than just generating code."
+      },
+      "cardLine": {
+        "zh": "AI Agent 的协同工程系统",
+        "en": "Engineering system for AI Agents"
+      },
+      "highlights": [
+        {
+          "zh": "提供计划、测试、自查等工程流程，让 Agent 能像资深工程师一样工作。",
+          "en": "Provides planning, testing, and self-review so agents work like senior engineers."
+        },
+        {
+          "zh": "拥有 72 位 Agent、329 项技能和 99 条命令备忘录，可复用的技能和工作流可在多个平台间迁移。",
+          "en": "72 agents, 329 skills, and 99 legacy command shims with reusable workflows across platforms."
+        },
+        {
+          "zh": "支持多平台适配（Claude Code、Codex、Cursor 等），并提供 AgentShield 安全扫描等附加功能。",
+          "en": "Multi-platform support (Claude Code, Codex, Cursor, etc.) with AgentShield security scanning."
+        },
+        {
+          "zh": "通过持续学习将重复的成功转化为可复用的技能，降低后续任务的重搭成本。",
+          "en": "Turns repeated wins into reusable skills via continuous learning, reducing re-setup cost."
+        }
+      ],
+      "cons": [],
+      "fitFor": [
+        {
+          "zh": "希望借助 AI 辅助编程、自动化代码审查或工程提效的开发团队",
+          "en": "Development teams implementing AI coding assistants, automated code review, or dev productivity"
+        },
+        {
+          "zh": "要把 Agent 能力嵌进自己产品的开发者",
+          "en": "Developers embedding agent capabilities into their own product"
+        },
+        {
+          "zh": "需要可扩展抽象层而非端到端方案的团队",
+          "en": "Teams wanting an extensible abstraction layer rather than a turnkey app"
+        }
+      ],
+      "quickstart": "# 摘自 affaan-m/ECC 的 README\nnpx ecc-universal@2.2.3 setup",
+      "interpretationSource": "llm",
+      "firstSeen": "2026-12-29",
+      "scoringVersion": "2.1.0"
+    },
+    {
+      "rank": 4,
+      "slug": "heygen-com-hyperframes",
+      "full_name": "heygen-com/hyperframes",
+      "name": "hyperframes",
+      "owner": "heygen-com",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "homepage": "https://hyperframes.studio/",
+      "language": "TypeScript",
+      "category": "app",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation",
+        "claude-code",
+        "ffmpeg"
+      ],
+      "stars": 116091,
+      "forks": 11215,
+      "openIssues": 311,
+      "contributors": 214,
+      "releases90d": 30,
+      "prActivity": 200,
+      "issueActivity": 200,
+      "weeklyGain": 3692,
+      "dailyGain": 527.4,
+      "growthRate": 3.2,
+      "forksGain": 708,
+      "forksGrowthRate": 6.3,
+      "gainSource": "snapshot",
+      "gainExact": true,
+      "gainUnreliable": false,
+      "gainLowerBound": false,
+      "gainCapped": false,
+      "rankChange": 0,
+      "scores": {
+        "heat": 93,
+        "community": 66,
+        "innovation": 79,
+        "practical": 100,
+        "ecosystem": 54,
+        "health": 83,
+        "forksGrowth": 84,
+        "activity": 100,
+        "overall": 83
+      },
+      "why": {
+        "zh": "近 7 天新增 3,692 star（日均约 527，相对存量增速 3.2%），累计 116,091 star、11,215 fork。窗口内被 fork 708 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，214 位贡献者共同维护。",
+        "en": "Gained 3,692 stars over the last 7 days (~527/day, 3.2% of its base), now at 116,091 stars and 11,215 forks. 708 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 214 contributors."
+      },
+      "intro": {
+        "zh": "HyperFrames 是 HeyGen 推出的开源 AI 视频编辑框架，Agent 可以通过编写 HTML、CSS、JS 等来生成和编辑视频。用户只需描述视频需求，框架即可渲染出可编辑的 MP4 项目，支持本地 CLI 和 AI 编码 Agent（如 Claude Code、Codex）调用。",
+        "en": "HyperFrames is HeyGen's open-source AI video editor framework where agents can generate and edit videos by writing HTML, CSS, JavaScript, etc. Users describe video needs and the framework renders an editable MP4 project, supporting local CLI and AI coding agent integration like Claude Code and Codex."
+      },
+      "cardLine": {
+        "zh": "开源 AI 视频编辑框架，Agent 可通过代码生成和编辑视频",
+        "en": "Open-source AI video editor framework for agents to generate and edit videos via code"
+      },
+      "highlights": [
+        {
+          "zh": "Agent 可通过描述或代码生成、修改视频的具体帧，实现精细化编辑",
+          "en": "Agents can generate and modify specific video frames via description or code for precise editing"
+        },
+        {
+          "zh": "无需 React 等框架，底层通过 HTML/CSS/JS 和 ffmpeg/GSAP 等库将内容渲染为 MP4",
+          "en": "No React required; renders deterministic MP4 from HTML/CSS/JS using ffmpeg, GSAP and other libraries"
+        },
+        {
+          "zh": "提供多种使用方式：在线 Studio app、CLI 调用或嵌入到现有 AI Agent 系统中",
+          "en": "Multiple usage modes: online Studio app, CLI invocation, or embedding into existing AI Agent systems"
+        },
+        {
+          "zh": "支持从现有视频改编，或基于文本提示生成全新视频内容",
+          "en": "Supports remixing existing videos or generating entirely new content from text prompts"
+        }
+      ],
+      "cons": [],
+      "fitFor": [
+        {
+          "zh": "希望借助 AI 辅助编程、自动化代码审查或工程提效的开发团队",
+          "en": "Development teams implementing AI coding assistants, automated code review, or dev productivity"
+        },
+        {
+          "zh": "探索多模态交互、端到端语音与视觉感知代理的前沿创新团队",
+          "en": "Innovative teams exploring multimodal interactions, end-to-end voice, and vision agents"
+        },
+        {
+          "zh": "希望开箱即用、直接上手体验的终端用户",
+          "en": "End users who want something usable out of the box"
+        }
+      ],
+      "quickstart": "# 摘自 heygen-com/hyperframes 的 README\nnpx skills add heygen-com/hyperframes     # pick \"Core Skills\" in the picker\n# or, with no picker (scripts, CI):\nnpx hyperframes skills update",
+      "interpretationSource": "llm",
+      "firstSeen": "2026-12-29",
+      "scoringVersion": "2.1.0"
+    },
+    {
+      "rank": 5,
+      "slug": "dietrichgebert-ponytail",
+      "full_name": "DietrichGebert/ponytail",
+      "name": "ponytail",
+      "owner": "DietrichGebert",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "homepage": "https://ponytail.dev/",
+      "language": "JavaScript",
+      "category": "framework",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm"
+      ],
+      "stars": 221609,
+      "forks": 13200,
+      "openIssues": 492,
+      "contributors": 143,
+      "releases90d": 15,
+      "prActivity": 148,
+      "issueActivity": 200,
+      "weeklyGain": 3088,
+      "dailyGain": 441.1,
+      "growthRate": 1.4,
+      "forksGain": 326,
+      "forksGrowthRate": 2.5,
+      "gainSource": "snapshot",
+      "gainExact": true,
+      "gainUnreliable": false,
+      "gainLowerBound": false,
+      "gainCapped": false,
+      "rankChange": 0,
+      "scores": {
+        "heat": 91,
+        "community": 40,
+        "innovation": 66,
+        "practical": 100,
+        "ecosystem": 61,
+        "health": 66,
+        "forksGrowth": 83,
+        "activity": 62,
+        "overall": 73
+      },
+      "why": {
+        "zh": "近 7 天新增 3,088 star（日均约 441，相对存量增速 1.4%），累计 221,609 star、13,200 fork。窗口内被 fork 326 次，最近一次提交在 15 天前，近 30 天新建 PR 148 个、issue 200 个，143 位贡献者共同维护。",
+        "en": "Gained 3,088 stars over the last 7 days (~441/day, 1.4% of its base), now at 221,609 stars and 13,200 forks. 326 new forks in the window; last push 15 day(s) ago; 148 PRs and 200 issues opened in the last 30 days; 143 contributors."
+      },
+      "intro": {
+        "zh": "Ponytail 是一组面向 AI 编程代理的技能，鼓励代理先看项目已有的组件和做法，只写任务真正需要的代码。它也提供代码审查、全仓库审计和任务转 PR 流程，适合希望代码更精简、同时不漏掉测试与安全检查的开发者。",
+        "en": "Ponytail is a set of skills for AI coding agents that encourages them to reuse what a project already has and write only what the task needs. It also offers code review, repository audits, and a task-to-PR workflow for developers who want leaner code without skipping tests or security checks."
+      },
+      "cardLine": {
+        "zh": "让编程代理少写不必要的代码，并协助审查、审计和交付 PR。",
+        "en": "A skill set that helps coding agents avoid needless code and review, audit, and deliver changes."
+      },
+      "highlights": [
+        {
+          "zh": "实现需求前先检查仓库已有组件，避免另装依赖或重复造轮子。",
+          "en": "Check for existing project components before adding dependencies or rebuilding features."
+        },
+        {
+          "zh": "审查改动涉及的代码，指出潜在缺陷、安全问题、测试缺口和可精简之处。",
+          "en": "Review code touched by a change for bugs, security issues, missing tests, and opportunities to simplify."
+        },
+        {
+          "zh": "先梳理整个仓库的入口和数据流，再排列问题优先级，帮助团队决定先修什么。",
+          "en": "Map repository entry points and data flows, then prioritize findings to help teams decide what to fix first."
+        },
+        {
+          "zh": "把工单或需求整理成计划，等待确认后继续推进并带回经过审查的 PR。",
+          "en": "Turn a ticket or requirements into a plan, wait for approval, and bring back a reviewed PR."
+        }
+      ],
+      "cons": [],
+      "fitFor": [
+        {
+          "zh": "希望借助 AI 辅助编程、自动化代码审查或工程提效的开发团队",
+          "en": "Development teams implementing AI coding assistants, automated code review, or dev productivity"
+        },
+        {
+          "zh": "要把 Agent 能力嵌进自己产品的开发者",
+          "en": "Developers embedding agent capabilities into their own product"
+        },
+        {
+          "zh": "需要可扩展抽象层而非端到端方案的团队",
+          "en": "Teams wanting an extensible abstraction layer rather than a turnkey app"
+        }
+      ],
+      "quickstart": "# 摘自 DietrichGebert/ponytail 的 README\n/plugin marketplace add DietrichGebert/ponytail",
+      "interpretationSource": "llm",
+      "firstSeen": "2026-12-29",
+      "scoringVersion": "2.1.0"
+    },
+    {
+      "rank": 6,
+      "slug": "pbakaus-impeccable",
+      "full_name": "pbakaus/impeccable",
+      "name": "impeccable",
+      "owner": "pbakaus",
+      "url": "https://github.com/pbakaus/impeccable",
+      "homepage": "https://impeccable.style/",
+      "language": "Rust",
+      "category": "other",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "anti-slop",
+        "design",
+        "slop"
+      ],
+      "stars": 132571,
+      "forks": 8132,
+      "openIssues": 82,
+      "contributors": 76,
+      "releases90d": 30,
+      "prActivity": 200,
+      "issueActivity": 200,
+      "weeklyGain": 2662,
+      "dailyGain": 380.3,
+      "growthRate": 2,
+      "forksGain": 203,
+      "forksGrowthRate": 2.5,
+      "gainSource": "snapshot",
+      "gainExact": true,
+      "gainUnreliable": false,
+      "gainLowerBound": false,
+      "gainCapped": false,
+      "rankChange": 0,
+      "scores": {
+        "heat": 88,
+        "community": 66,
+        "innovation": 57,
+        "practical": 100,
+        "ecosystem": 44,
+        "health": 91,
+        "forksGrowth": 70,
+        "activity": 100,
+        "overall": 77
+      },
+      "why": {
+        "zh": "近 7 天新增 2,662 star（日均约 380，相对存量增速 2%），累计 132,571 star、8,132 fork。窗口内被 fork 203 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，76 位贡献者共同维护。",
+        "en": "Gained 2,662 stars over the last 7 days (~380/day, 2% of its base), now at 132,571 stars and 8,132 forks. 203 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 76 contributors."
+      },
+      "intro": {
+        "zh": "Impeccable 为 AI 编程助手提供一套设计表达词汇和操作技能，帮助你改进现有界面、创建新页面，并检查交付质量。安装后在项目中初始化，Agent 会读取代码并整理项目背景；之后你可以指定某个组件做视觉调整，或用 critique 和 audit 找出优先要修的问题。",
+        "en": "Impeccable gives AI coding agents a design vocabulary and skills for improving existing interfaces, creating new pages, and reviewing the result. Install it and initialize it in your project; the agent reads the code and records project context. Then target a component for a visual change, or use critique and audit to identify issues to fix first."
+      },
+      "cardLine": {
+        "zh": "为 AI 编程助手补上设计指令、界面改进和质量检查能力。",
+        "en": "Give AI coding agents design guidance, interface improvements, and quality checks."
+      },
+      "highlights": [
+        {
+          "zh": "用明确的设计指令调整指定组件，减少“让它更好看”带来的猜测。",
+          "en": "Use specific design commands on a chosen component instead of vague requests like “make it look better.”"
+        },
+        {
+          "zh": "运行 critique，按可用性启发式评估界面，并排列优先修复项。",
+          "en": "Run critique to assess an interface against usability heuristics and rank fixes by priority."
+        },
+        {
+          "zh": "通过 audit 检查无障碍、性能、主题和响应式表现，并标注问题等级。",
+          "en": "Use audit to check accessibility, performance, theming, and responsive behavior, with ranked findings."
+        },
+        {
+          "zh": "用确定性规则检测常见界面设计问题，无需 LLM 或 API 密钥。",
+          "en": "Use deterministic rules to flag common interface design problems, without an LLM or API key."
+        }
+      ],
+      "cons": [],
+      "fitFor": [],
+      "quickstart": "# 摘自 pbakaus/impeccable 的 README\nnpx impeccable install",
+      "interpretationSource": "llm",
+      "firstSeen": "2026-12-29",
+      "scoringVersion": "2.1.0"
+    },
+    {
+      "rank": 7,
+      "slug": "leonxlnx-taste-skill",
+      "full_name": "Leonxlnx/taste-skill",
+      "name": "taste-skill",
+      "owner": "Leonxlnx",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "homepage": "https://tasteskill.dev/",
+      "language": "JavaScript",
+      "category": "tool",
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "claude-code",
+        "codex",
+        "cursor",
+        "design-system",
+        "frontend"
+      ],
+      "stars": 134869,
+      "forks": 9185,
+      "openIssues": 82,
+      "contributors": 32,
+      "releases90d": 10,
+      "prActivity": 51,
+      "issueActivity": 79,
+      "weeklyGain": 2262,
+      "dailyGain": 323.1,
+      "growthRate": 1.7,
+      "forksGain": 176,
+      "forksGrowthRate": 1.9,
+      "gainSource": "snapshot",
+      "gainExact": true,
+      "gainUnreliable": false,
+      "gainLowerBound": false,
+      "gainCapped": false,
+      "rankChange": 0,
+      "scores": {
+        "heat": 86,
+        "community": 58,
+        "innovation": 58,
+        "practical": 83,
+        "ecosystem": 46,
+        "health": 86,
+        "forksGrowth": 66,
+        "activity": 16,
+        "overall": 63
+      },
+      "why": {
+        "zh": "近 7 天新增 2,262 star（日均约 323，相对存量增速 1.7%），累计 134,869 star、9,185 fork。窗口内被 fork 176 次，最近一次提交在 1 天前，近 30 天新建 PR 51 个、issue 79 个，32 位贡献者共同维护。",
+        "en": "Gained 2,262 stars over the last 7 days (~323/day, 1.7% of its base), now at 134,869 stars and 9,185 forks. 176 new forks in the window; last push 1 day(s) ago; 51 PRs and 79 issues opened in the last 30 days; 32 contributors."
+      },
+      "intro": {
+        "zh": "这是一个为编码代理提供「设计品味」的技能包。你只需提供简要需求和资产，它就能自动挑选布局、生成文案，并通过浏览器预览效果，特别适合快速搭建网站、作品集或仪表盘。",
+        "en": "A skill package that gives coding agents 'taste': art direction, reference images, and a browser check instead of generic AI pages. It helps your agent design and build websites, portfolios, and dashboards from a brief and assets, picking a layout, writing copy, and verifying the result in a browser."
+      },
+      "cardLine": {
+        "zh": "为编码代理提供设计品味、参考图片和浏览器检查的技能包",
+        "en": "A skill package giving coding agents art direction, reference images, and browser checks"
+      },
+      "highlights": [
+        {
+          "zh": "无需全局安装或 API key，直接解压使用即可",
+          "en": "No global installation, account, API key, or package install required; use by unpacking locally"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "暂无独立文档系统（如 Wiki/Docs），查阅细节可能需通读 README",
+          "en": "No dedicated docs portal — onboarding relies primarily on README"
+        }
+      ],
+      "fitFor": [
+        {
+          "zh": "想给现有工作流加一层 Agent 自动化的团队",
+          "en": "Teams adding an agent-automation layer to an existing workflow"
+        },
+        {
+          "zh": "偏工具链方向、重视可观测性的工程师",
+          "en": "Engineers on the tooling side who value observability"
+        }
+      ],
+      "quickstart": "# 摘自 Leonxlnx/taste-skill 的 README\nnpx skills add Leonxlnx/taste-skill --skill design-taste-frontend",
+      "interpretationSource": "llm",
+      "firstSeen": "2026-12-29",
+      "scoringVersion": "2.1.0"
+    },
+    {
+      "rank": 8,
+      "slug": "graphify-labs-graphify",
+      "full_name": "Graphify-Labs/graphify",
+      "name": "graphify",
+      "owner": "Graphify-Labs",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "homepage": "",
+      "language": "Python",
+      "category": "framework",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "ast",
+        "claude-code",
+        "code-analysis",
+        "code-search",
+        "codex",
+        "cursor"
+      ],
+      "stars": 166271,
+      "forks": 16078,
+      "openIssues": 2121,
+      "contributors": 418,
+      "releases90d": 30,
+      "prActivity": 200,
+      "issueActivity": 200,
+      "weeklyGain": 2165,
+      "dailyGain": 309.3,
+      "growthRate": 1.3,
+      "forksGain": 235,
+      "forksGrowthRate": 1.5,
+      "gainSource": "snapshot",
+      "gainExact": true,
+      "gainUnreliable": false,
+      "gainLowerBound": false,
+      "gainCapped": false,
+      "rankChange": 0,
+      "scores": {
+        "heat": 84,
+        "community": 66,
+        "innovation": 79,
+        "practical": 100,
+        "ecosystem": 74,
+        "health": 69,
+        "forksGrowth": 82,
+        "activity": 100,
+        "overall": 83
+      },
+      "why": {
+        "zh": "近 7 天新增 2,165 star（日均约 309，相对存量增速 1.3%），累计 166,271 star、16,078 fork。窗口内被 fork 235 次，最近一次提交在 1 天前，近 30 天新建 PR 200 个、issue 200 个，418 位贡献者共同维护。",
+        "en": "Gained 2,165 stars over the last 7 days (~309/day, 1.3% of its base), now at 166,271 stars and 16,078 forks. 235 new forks in the window; last push 1 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 418 contributors."
+      },
+      "intro": {
+        "zh": "把整个代码库连同文档、SQL schema、配置甚至 PDF 一起，变成一张可以查询的知识图谱。在 Claude Code、Cursor 等 AI 助手里输入 /graphify，它就用 tree-sitter 本地解析代码建图，之后你可以直接提问、追踪依赖，而不是在文件里 grep。",
+        "en": "Turn your whole codebase — code, docs, SQL schemas, configs, even PDFs — into a queryable knowledge graph. Type /graphify in Claude Code, Cursor or another assistant and it maps the project locally with deterministic tree-sitter parsing, so you ask questions and trace dependencies instead of grepping through files."
+      },
+      "cardLine": {
+        "zh": "把代码库变成可查询知识图谱，AI 助手输入 /graphify 即可建图提问",
+        "en": "Turns your codebase into a queryable knowledge graph via a /graphify skill for AI coding assistants."
+      },
+      "highlights": [
+        {
+          "zh": "代码用 tree-sitter 本地确定性解析，不调 LLM，数据不出本机。",
+          "en": "Code is parsed locally with tree-sitter AST — deterministic, no LLM, nothing leaves your machine."
+        },
+        {
+          "zh": "每条边都标注 EXTRACTED 或 INFERRED，直接读自源码还是推断一目了然。",
+          "en": "Every edge is tagged EXTRACTED or INFERRED, so you can tell direct reads from inferences."
+        },
+        {
+          "zh": "不是向量索引，是可遍历的真实图谱：提问、追路径、解释概念都行。",
+          "en": "A real traversable graph, not a vector index: ask questions, trace paths, explain concepts."
+        },
+        {
+          "zh": "支持 Claude Code、Cursor、Codex、Gemini CLI 等 20+ 助手。",
+          "en": "Works with Claude Code, Cursor, Codex, Gemini CLI and 20+ other assistants."
+        }
+      ],
+      "cons": [],
+      "fitFor": [
+        {
+          "zh": "需要搭建知识库、文档问答或 RAG 检索链路的团队",
+          "en": "Teams building knowledge bases, doc Q&A, or RAG retrieval pipelines"
+        },
+        {
+          "zh": "希望借助 AI 辅助编程、自动化代码审查或工程提效的开发团队",
+          "en": "Development teams implementing AI coding assistants, automated code review, or dev productivity"
+        },
+        {
+          "zh": "要把 Agent 能力嵌进自己产品的开发者",
+          "en": "Developers embedding agent capabilities into their own product"
+        }
+      ],
+      "quickstart": "# 摘自 Graphify-Labs/graphify 的 README\nbrew install python@3.12 uv",
+      "interpretationSource": "llm",
+      "firstSeen": "2026-12-29",
+      "scoringVersion": "2.1.0"
+    },
+    {
+      "rank": 9,
+      "slug": "firecrawl-firecrawl",
+      "full_name": "firecrawl/firecrawl",
+      "name": "firecrawl",
+      "owner": "firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "homepage": "https://firecrawl.dev/",
+      "language": "TypeScript",
+      "category": "framework",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-crawler",
+        "ai-scraping",
+        "ai-search",
+        "crawler",
+        "data-extraction",
+        "html-to-markdown"
+      ],
+      "stars": 225324,
+      "forks": 11758,
+      "openIssues": 1250,
+      "contributors": 173,
+      "releases90d": 0,
+      "prActivity": 200,
+      "issueActivity": 200,
+      "weeklyGain": 2107,
+      "dailyGain": 301,
+      "growthRate": 0.9,
+      "forksGain": 136,
+      "forksGrowthRate": 1.2,
+      "gainSource": "snapshot",
+      "gainExact": true,
+      "gainUnreliable": false,
+      "gainLowerBound": false,
+      "gainCapped": false,
+      "rankChange": 0,
+      "scores": {
+        "heat": 81,
+        "community": 68,
+        "innovation": 46,
+        "practical": 62,
+        "ecosystem": 71,
+        "health": 92,
+        "forksGrowth": 57,
+        "activity": 100,
+        "overall": 71
+      },
+      "why": {
+        "zh": "近 7 天新增 2,107 star（日均约 301，相对存量增速 0.9%），累计 225,324 star、11,758 fork。窗口内被 fork 136 次，最近一次提交在 0 天前，近 30 天新建 PR 200 个、issue 200 个，173 位贡献者共同维护。",
+        "en": "Gained 2,107 stars over the last 7 days (~301/day, 0.9% of its base), now at 225,324 stars and 11,758 forks. 136 new forks in the window; last push 0 day(s) ago; 200 PRs and 200 issues opened in the last 30 days; 173 contributors."
+      },
+      "intro": {
+        "zh": "让 Agent 更聪明的知识基础设施。它把网络连接作为工具，并通过 Alexandria 库接入公司档案、法院记录、研究论文等结构化数据。一键即可在 Agent already 用的工具中搜索、阅读并操作网页。",
+        "en": "Knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. One key gives your agents search, read and act capabilities on the web, working in the tools they already use."
+      },
+      "cardLine": {
+        "zh": "一键连接网络，让 Agent 能搜索、阅读并操作任意网页。",
+        "en": "One-click web connection enabling agents to search, read and act on any webpage."
+      },
+      "highlights": [
+        {
+          "zh": "提供 Firecrawl Local、Cloud 和 Self-hosting 三种部署模式，满足不同规模和安全需求的项目。",
+          "en": "Offers Firecrawl Local, Cloud and Self-hosting modes to suit different scales and security needs."
+        },
+        {
+          "zh": "内置网页抓取、搜索和交互功能，可获取清晰的 Markdown、结构化数据和截图，减少 LLM token 消耗。",
+          "en": "Built-in web scraping, search and interaction features that deliver clean Markdown, structured data and screenshots, reducing LLM token consumption."
+        },
+        {
+          "zh": "支持无 API key 使用（Firecrawl Keyless），每日按 IP 封顶，免费账户每月赠送 1000 积分。",
+          "en": "Supports keyless usage (Firecrawl Keyless), capped per IP daily; free accounts get 1,000 credits monthly."
+        },
+        {
+          "zh": "可通过 Alexandria 库调用公司财报、法院记录、研究论文等专业数据源，让 Agent 能获取可靠的结构化信息。",
+          "en": "Via Alexandria library, agents can call professional data sources like company filings, court records and research papers to retrieve reliable structured information."
+        }
+      ],
+      "cons": [
+        {
+          "zh": "暂无独立文档系统（如 Wiki/Docs），查阅细节可能需通读 README",
+          "en": "No dedicated docs portal — onboarding relies primarily on README"
+        },
+        {
+          "zh": "近 90 天未发布正式 Release 版本",
+          "en": "No formal releases in the last 90 days"
+        }
+      ],
+      "fitFor": [
+        {
+          "zh": "需要搭建知识库、文档问答或 RAG 检索链路的团队",
+          "en": "Teams building knowledge bases, doc Q&A, or RAG retrieval pipelines"
+        },
+        {
+          "zh": "需要网页自动化操作、跨系统流程 RPA 或数据采集的工程师",
+          "en": "Engineers requiring web browser automation, cross-system RPA, or web data extraction"
+        },
+        {
+          "zh": "要把 Agent 能力嵌进自己产品的开发者",
+          "en": "Developers embedding agent capabilities into their own product"
+        }
+      ],
+      "quickstart": "# 摘自 firecrawl/firecrawl 的 README\nnpx -y firecrawl-cli@latest scrape https://firecrawl.dev",
+      "interpretationSource": "llm",
+      "firstSeen": "2026-12-29",
+      "scoringVersion": "2.1.0"
+    },
+    {
+      "rank": 10,
+      "slug": "blader-humanizer",
+      "full_name": "blader/humanizer",
+      "name": "humanizer",
+      "owner": "blader",
+      "url": "https://github.com/blader/humanizer",
+      "homepage": "https://skills.sh/blader/humanizer",
+      "language": "Other",
+      "category": "framework",
+      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "topics": [
+        "agent-skills",
+        "ai-humanizer",
+        "ai-writing",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "stars": 85624,
+      "forks": 6822,
+      "openIssues": 2,
+      "contributors": 31,
+      "releases90d": 5,
+      "prActivity": 35,
+      "issueActivity": 45,
+      "weeklyGain": 1915,
+      "dailyGain": 273.6,
+      "growthRate": 2.2,
+      "forksGain": 164,
+      "forksGrowthRate": 2.4,
+      "gainSource": "snapshot",
+      "gainExact": true,
+      "gainUnreliable": false,
+      "gainLowerBound": false,
+      "gainCapped": false,
+      "rankChange": null,
+      "scores": {
+        "heat": 79,
+        "community": 54,
+        "innovation": 54,
+        "practical": 100,
+        "ecosystem": 26,
+        "health": 88,
+        "forksGrowth": 59,
+        "activity": 7,
+        "overall": 59
+      },
+      "why": {
+        "zh": "近 7 天新增 1,915 star（日均约 274，相对存量增速 2.2%），累计 85,624 star、6,822 fork。窗口内被 fork 164 次，最近一次提交在 1 天前，近 30 天新建 PR 35 个、issue 45 个，31 位贡献者共同维护。",
+        "en": "Gained 1,915 stars over the last 7 days (~274/day, 2.2% of its base), now at 85,624 stars and 6,822 forks. 164 new forks in the window; last push 1 day(s) ago; 35 PRs and 45 issues opened in the last 30 days; 31 contributors."
+      },
+      "intro": {
+        "zh": "一个去除 AI 写作痕迹的技能，能把机器生成的英文文本润色得像人类写的一样自然流畅。适用于 Claude Code、Codex、Cursor 等主流 Agent，只需粘贴草稿即可改写，帮助匹配目标受众的语气。",
+        "en": "An agent skill that rewrites AI-sounding English prose so it reads like you wrote it. Works with Claude Code, Codex, Cursor, and more; just paste your draft and the skill rewrites it, helping match the tone to the reader."
+      },
+      "cardLine": {
+        "zh": "润色 AI 生成的文本，让其读起来像人类写的。",
+        "en": "Rewrites AI-generated text to read like a human wrote it."
+      },
+      "highlights": [
+        {
+          "zh": "基于维基百科 26 种 AI 写作迹象进行检测和改写，针对真实草稿进行了大量训练。",
+          "en": "Based on 26 AI writing signs from Wikipedia; trained on real drafts for detection and rewriting."
+        },
+        {
+          "zh": "能匹配用户的个人写作风格，通过提供写作样本让输出更符合个人或品牌调性。",
+          "en": "Can match the user's personal writing style; with a writing sample, output adapts to personal or brand tone."
+        },
+        {
+          "zh": "支持多种主流 Agent（Claude Code、Codex、Cursor 等）的一键安装和使用，无需复杂配置。",
+          "en": "One-click installation and use with major agents like Claude Code, Codex, Cursor, without complex configuration."
+        },
+        {
+          "zh": "在草稿已可用时会自动跳过改写，仅在需要润色时介入，提升效率。",
+          "en": "Leaves already-working drafts untouched, only intervening when polishing is needed, improving efficiency."
+        }
+      ],
+      "cons": [],
+      "fitFor": [
+        {
+          "zh": "要把 Agent 能力嵌进自己产品的开发者",
+          "en": "Developers embedding agent capabilities into their own product"
+        },
+        {
+          "zh": "需要可扩展抽象层而非端到端方案的团队",
+          "en": "Teams wanting an extensible abstraction layer rather than a turnkey app"
+        }
+      ],
+      "quickstart": "# 摘自 blader/humanizer 的 README\nnpx skills add blader/humanizer",
+      "interpretationSource": "llm",
+      "firstSeen": "2026-12-29",
+      "scoringVersion": "2.1.0"
+    }
+  ]
+}
